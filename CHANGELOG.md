@@ -2,6 +2,12 @@
 
 All notable changes to Gnoril Desktop are documented in this file.
 
+## [0.2.6] - 2026-12-14
+
+### Fixed
+- Fixed clicking EPUB Table of Contents chapters (or toggling sidebars) tearing down and reloading the EPUB rendition back to the previous reading position (#11).
+- Fixed EPUB Table of Contents navigation and active-chapter highlighting failing for relative, nested, or URL-encoded TOC hrefs by resolving them against book spine items (#12).
+
 ## [0.2.5] - 2026-12-12
 
 ### Added
